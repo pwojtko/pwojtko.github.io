@@ -1,6 +1,6 @@
 title: "Patryk Wojtkowski"
 author: "Patryk Wojtkowski"
-description: "CS PhD student studying social computing — how attitudes and behavior form and spread in online communities, using large-scale LLM and weak-supervision pipelines on Reddit."
+description: "Patryk Wojtkowski — CS PhD student at the University of Iowa, studying how beliefs and behavior spread through online communities."
 email: "patwojtk@gmail.com"
 url: "https://pwojtko.github.io"
 lang: en
@@ -18,8 +18,9 @@ nav:
     url: /research/
   - title: About
     url: /about/
-  - title: Blog
-    url: /blog/
+  # Blog is hidden from the nav until there are posts. Uncomment to restore.
+  # - title: Blog
+  #   url: /blog/
 
 # --- Build settings ---
 markdown: kramdown

@@ -2,42 +2,38 @@
 layout: page
 title: Research
 permalink: /research/
-intro: "I study how attitudes and behavior form and spread in online communities, using large-scale computational methods on Reddit. The through-line across my projects is building scalable LLM and weak-supervision pipelines that recover latent attitudes and behavioral states in consequential online communities."
+intro: "Two active projects. Both work with public discussion on Reddit and ask how attitudes move through a community — but the communities, the stakes, and what 'movement' even means are very different."
 description: "Research on social computing — vaccine hesitancy and retail-investor communities on Reddit."
 ---
 
 ## Vaccine hesitancy in online discourse
 
-<p class="proj-status">Active project</p>
+<p class="proj-status">Active</p>
 
-How do vaccine attitudes shift as discussion moves through an online community? I classify
-Reddit posts and comments into attitude states — pro, neutral, anti, and dormant — using
-LLM-based classification combined with weak-supervision labeling to scale annotation beyond what
-hand-labeling allows. Those per-message states then feed a compartmental, epidemic-style model,
-letting me study how hesitancy spreads and decays through a community much like a contagion
-process. The aim is to turn messy online discourse into interpretable population-level dynamics
-that can inform public-health and platform decisions.
-
-<p class="proj-links">Paper and code: <span class="soon">coming soon.</span></p>
+Vaccine attitudes aren't fixed. People warm up, cool off, go quiet, and change their minds, often
+in the middle of an argument with a stranger. I read those shifts at scale across Reddit — sorting
+where people stand, from convinced to opposed to simply gone quiet — and then model how a whole
+community's stance moves over time, borrowing the math epidemiologists use for contagion. Seen
+this way, hesitancy isn't a fixed share of the population; it's something that ebbs and flows, and
+that you can watch ebb and flow.
 
 ## Retail-investor communities and market behavior
 
-<p class="proj-status">Active project</p>
+<p class="proj-status">Active</p>
 
-Studying finance and retail-investor communities such as r/WallStreetBets. The work spans three
-pieces: identifying which communities are relevant, building hype and sentiment lexicons tuned to
-how these communities actually talk, and analyzing how social dynamics relate to market behavior.
-As in the vaccine project, the goal is to recover the latent signals driving collective behavior
-from large-scale, noisy social data.
-
-<p class="proj-links">Paper and code: <span class="soon">coming soon.</span></p>
+The second project lives in finance forums like r/WallStreetBets, where hype is practically its own
+language. Part of the work is cartography — figuring out which communities actually matter — and
+part of it is translation: building a vocabulary for the slang and sentiment these crowds run on,
+then asking how all that noise lines up with what markets actually do.
 
 ## Methods
 
-- LLM-based classification of attitudes and stances at scale
-- Weak supervision for building large labeled datasets without exhaustive hand-annotation
-- Compartmental, epidemic-style modeling of how states spread through a community
-- Lexicon construction for hype and sentiment in domain-specific language
-- Large-scale Reddit data collection and analysis
+The machinery underneath both:
 
-Publications, preprints, and code repositories will be linked here as the work develops.
+- LLM-based classification of stance and attitude at scale
+- Weak supervision to label far more data than hand-coding could reach
+- Compartmental, epidemic-style modeling of how attitudes spread
+- Sentiment and "hype" lexicons tuned to domain-specific language
+- Large-scale collection and analysis of Reddit data
+
+<p style="color:var(--faint); font-size:0.92rem; margin-top:34px;">Papers and code will follow as the projects mature.</p>
