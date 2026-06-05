@@ -4,73 +4,50 @@ title: Home
 ---
 
 <section class="hero wrap">
-  <p class="eyebrow">Social Computing · Computational Social Science</p>
+  <p class="kicker">Social Computing · Computational Social Science</p>
   <h1>Patryk Wojtkowski</h1>
   <p class="lede">
-    First-year CS PhD student studying <strong>how attitudes and behavior form and spread
-    in online communities</strong>. I build scalable LLM-agent and weak-supervision pipelines
-    that recover latent attitudes and behavioral states from large-scale Reddit discourse.
+    I study how attitudes and behavior form and spread in online communities. My work builds
+    large-scale LLM and weak-supervision pipelines that recover latent attitudes and behavioral
+    states from Reddit discourse.
   </p>
   <p class="affil">PhD student at the <strong>University of Iowa</strong>, advised by <strong>Rishab Nithyanand</strong>.</p>
-  <div class="actions">
-    <a class="btn primary" href="{{ '/research/' | relative_url }}">View research</a>
-    <a class="btn" href="mailto:{{ site.email }}">Get in touch</a>
+  <div class="linkrow">
+    <a href="{{ '/research/' | relative_url }}">Research</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="mailto:{{ site.email }}">Email</a>
   </div>
 </section>
 
 <section class="block wrap">
-  <div class="section-head">
-    <h2>Research</h2>
-    <a href="{{ '/research/' | relative_url }}">All projects →</a>
+  <h2 class="section-title">Research</h2>
+
+  <div class="entry">
+    <span class="label">Active</span>
+    <h3>Vaccine hesitancy in online discourse</h3>
+    <p>
+      Classifying Reddit posts and comments into attitude states — pro, neutral, anti, and
+      dormant — with LLM-based classification and weak supervision, then feeding those signals
+      into a compartmental, epidemic-style model of how hesitancy moves through a community.
+    </p>
   </div>
-  <div class="cards">
 
-    <div class="card">
-      <h3>Vaccine hesitancy in online discourse</h3>
-      <p>
-        Modeling how vaccine attitudes shift across a community. I classify Reddit posts and
-        comments into attitude states — pro, neutral, anti, and dormant — with LLM-based
-        classification and weak-supervision labeling, then feed those signals into a
-        compartmental (epidemic-style) model of how hesitancy moves through a population.
-      </p>
-      <div class="tag-row">
-        <span class="status">Active</span>
-        <span class="tag">LLM classification</span>
-        <span class="tag">Weak supervision</span>
-        <span class="tag">Compartmental modeling</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>Retail-investor communities &amp; market behavior</h3>
-      <p>
-        Studying finance communities such as r/WallStreetBets: identifying the relevant
-        communities, building hype and sentiment lexicons, and analyzing how social dynamics
-        relate to market behavior.
-      </p>
-      <div class="tag-row">
-        <span class="status">Active</span>
-        <span class="tag">Sentiment lexicons</span>
-        <span class="tag">Social dynamics</span>
-        <span class="tag">Market behavior</span>
-      </div>
-    </div>
-
+  <div class="entry">
+    <span class="label">Active</span>
+    <h3>Retail-investor communities and market behavior</h3>
+    <p>
+      Studying finance communities such as r/WallStreetBets: identifying the relevant
+      communities, building hype and sentiment lexicons, and analyzing how social dynamics
+      relate to market behavior.
+    </p>
   </div>
 </section>
 
 <section class="block wrap">
-  <div class="section-head">
-    <h2>Through-line</h2>
-  </div>
-  <p class="lede" style="font-size:1.06rem;">
-    Both projects share a methodological core: <strong>scalable LLM-agent and weak-supervision
-    pipelines that recover latent attitudes and behavioral states in consequential online
-    communities</strong> — with downstream relevance to public-health and platform decisions.
+  <h2 class="section-title">Approach</h2>
+  <p style="color:var(--muted); margin:0;">
+    Both projects share a methodological core: scalable LLM and weak-supervision pipelines that
+    recover latent attitudes and behavioral states in consequential online communities, with
+    downstream relevance to public-health and platform decisions.
   </p>
-  <div class="contact-row">
-    <a class="btn" href="{{ '/about/' | relative_url }}">About me</a>
-    <a class="btn" href="{{ site.social.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
-  </div>
 </section>
