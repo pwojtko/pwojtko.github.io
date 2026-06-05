@@ -1,0 +1,13 @@
+# Jekyll build output & caches (built by CI / locally, never committed)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Local Ruby deps (GitHub Pages builds on its own runner)
+Gemfile.lock
+vendor/
+.bundle/
+
+# OS cruft
+.DS_Store

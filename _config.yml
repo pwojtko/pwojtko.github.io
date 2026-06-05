@@ -1,12 +1,32 @@
 title: "Patryk Wojtkowski"
-description: "CS grad student | DL | Security/Privacy | Systems"
-theme: minima
+author: "Patryk Wojtkowski"
+description: "CS PhD student studying social computing — how attitudes and behavior form and spread in online communities, using large-scale LLM and weak-supervision pipelines on Reddit."
+email: "patwojtk@gmail.com"
+url: "https://pwojtko.github.io"
+lang: en
 
-show_excerpts: true
+# --- Contact / social links ---
+# TODO: replace the LinkedIn placeholder below with your real profile URL.
+social:
+  linkedin: "https://www.linkedin.com/in/your-handle"
 
-header_pages:
-  - projects.md
-  - about.md
+# --- Top navigation ---
+nav:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: About
+    url: /about/
+  - title: Blog
+    url: /blog/
 
-# Nice clean URLs for posts
+# --- Build settings ---
+markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
