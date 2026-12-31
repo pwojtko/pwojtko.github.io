@@ -15,15 +15,18 @@ h1 { font-size: 28px; }
 h2 { font-size: 20px; margin: 22px 0 8px; }
 h3 { font-size: 16px; margin: 12px 0 4px; }
 p, ul { margin: 0 0 10px; }
-.photo { float: right; width: 170px; height: auto; margin: 0 0 12px 20px; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 4px; font-size: 12px; font-style: italic; text-align: center; }
+.photo { float: right; width: 170px; margin: 0 0 12px 20px; }
 .assistant { display: flex; align-items: flex-start; margin-bottom: 14px; }
-.assistant img { width: 260px; height: auto; margin-right: 20px; }
+.assistant figure { flex: none; width: 260px; margin-right: 20px; }
 .date { white-space: nowrap; }
 .updated { font-size: 13px; }
 @media (max-width: 480px) {
 .photo { width: 120px; }
 .assistant { display: block; }
-.assistant img { display: block; margin: 0 0 10px; }
+.assistant figure { margin: 0 0 10px; }
 }
 </style>
 </head>

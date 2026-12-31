@@ -23,7 +23,10 @@ layout: default
 {%- endfor -%}
 <h1>{{ site.title }}</h1>
 
-{% if photo %}<img class="photo" src="{{ photo | relative_url | uri_escape }}" alt="{{ site.title }}">{% endif %}
+{% if photo %}<figure class="photo">
+<img src="{{ photo | relative_url | uri_escape }}" alt="{{ site.title }}">
+<figcaption>Photo by Mark Pryor Jr.</figcaption>
+</figure>{% endif %}
 
 <p>
 PhD Student in Computer Science<br>
@@ -124,7 +127,10 @@ for a copy.
 
 {% if apollo %}<h2>Research Assistant</h2>
 <div class="assistant">
+<figure>
 <img src="{{ apollo | relative_url | uri_escape }}" alt="Apollo">
+<figcaption>Photo by Mark Pryor Jr.</figcaption>
+</figure>
 <div>
 <p><b>Apollo</b><br>
 Research Assistant</p>
