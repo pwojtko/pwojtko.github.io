@@ -1,30 +1,7 @@
 title: "Patryk Wojtkowski"
-author: "Patryk Wojtkowski"
-description: "Patryk Wojtkowski — CS PhD student at the University of Iowa, studying how beliefs and behavior spread through online communities."
+description: "Patryk Wojtkowski, PhD student in Computer Science at the University of Iowa."
 email: "patwojtk@gmail.com"
 url: "https://pwojtko.github.io"
-lang: en
-
-# --- Contact / social links ---
-# TODO: replace the LinkedIn placeholder below with your real profile URL.
-social:
-  linkedin: "https://www.linkedin.com/in/your-handle"
-
-# --- Top navigation ---
-nav:
-  - title: Home
-    url: /
-  - title: Research
-    url: /research/
-  - title: About
-    url: /about/
-  # Blog is hidden from the nav until there are posts. Uncomment to restore.
-  # - title: Blog
-  #   url: /blog/
-
-# --- Build settings ---
-markdown: kramdown
-permalink: /blog/:year/:month/:day/:title/
 
 exclude:
   - README.md

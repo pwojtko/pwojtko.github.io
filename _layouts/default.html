@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-{% include head.html %}
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<style>
+body { max-width: 700px; margin: 20px auto; padding: 0 12px; background: #fff; color: #000; font-family: "Times New Roman", Times, serif; }
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+h1 { font-size: 28px; }
+h2 { font-size: 20px; clear: both; }
+.photo { float: right; width: 170px; height: auto; margin: 0 0 12px 20px; }
+.updated { font-size: 13px; }
+@media (max-width: 480px) { .photo { width: 120px; } }
+</style>
+</head>
 <body>
-  {% include header.html %}
-  <main class="content">
-    {{ content }}
-  </main>
-  {% include footer.html %}
+{{ content }}
 </body>
 </html>

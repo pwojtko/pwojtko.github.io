@@ -1,47 +1,43 @@
 ---
-layout: home
-title: Home
+layout: default
 ---
+{%- comment -%} Uses whichever jpg/png/gif/webp image is in the photo/ folder. {%- endcomment -%}
+{%- assign photo = nil -%}
+{%- for f in site.static_files -%}
+  {%- assign ext = f.extname | downcase -%}
+  {%- if f.path contains "/photo/" -%}
+    {%- if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".gif" or ext == ".webp" -%}
+      {%- assign photo = f.path -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+<h1>Patryk Wojtkowski</h1>
 
-<section class="hero wrap">
-  <p class="kicker">Social Computing · Computational Social Science</p>
-  <h1>Patryk Wojtkowski</h1>
-  <p class="lede">
-    I study what online communities come to believe, and how those beliefs spread, harden, or
-    quietly fade as people argue them out in public. It turns out the back-and-forth of a comment
-    thread can tell you something real about the world outside it.
-  </p>
-  <p class="affil">First-year Computer Science PhD student at the <strong>University of Iowa</strong>, advised by <strong>Rishab Nithyanand</strong>.</p>
-  <div class="linkrow">
-    <a href="{{ '/research/' | relative_url }}">Research</a>
-    <a href="{{ '/about/' | relative_url }}">About</a>
-    <a href="mailto:{{ site.email }}">Email</a>
-  </div>
-</section>
+{% if photo %}<img class="photo" src="{{ photo | relative_url | uri_escape }}" alt="Patryk Wojtkowski">{% endif %}
 
-<section class="block wrap">
-  <h2 class="section-title">Research</h2>
+<p>
+PhD student, Computer Science<br>
+University of Iowa<br>
+<a href="mailto:{{ site.email }}">{{ site.email }}</a>
+</p>
 
-  <div class="entry">
-    <span class="label">Active</span>
-    <h3>Vaccine hesitancy in online discourse</h3>
-    <p>How attitudes toward vaccines shift across a community over time, modeled the way epidemiologists model the spread of a disease.</p>
-  </div>
+<p>
+I am a PhD student in Computer Science at the University of Iowa, advised by
+Rishab Nithyanand. I study online communities, mostly on Reddit. I also did my
+B.S. and Master of Computer Science at Iowa.
+</p>
 
-  <div class="entry">
-    <span class="label">Active</span>
-    <h3>Retail-investor communities and market behavior</h3>
-    <p>What the crowd in forums like r/WallStreetBets is actually saying, and how that talk tracks with what markets do.</p>
-  </div>
+<h2>Working Papers</h2>
+<ul>
+<li>Vaccine hesitancy in online discourse</li>
+<li>Retail-investor communities and market behavior</li>
+</ul>
 
-  <p style="margin-top:24px;"><a href="{{ '/research/' | relative_url }}">More on both projects &rarr;</a></p>
-</section>
+<h2>Published</h2>
+<p>None yet.</p>
 
-<section class="block wrap">
-  <h2 class="section-title">Why this matters</h2>
-  <p style="color:var(--muted); margin:0;">
-    Neither of these communities is just a curiosity. What gets said in them feeds into real
-    decisions — whether a family trusts a vaccine, how a market reads a crowd, where a platform
-    draws its lines. I'd rather that influence be measured than guessed at.
-  </p>
-</section>
+<h2>CV</h2>
+<p>Available on request. <a href="mailto:{{ site.email }}?subject=CV%20request">Email me</a> for a copy.</p>
+
+<hr>
+<p class="updated">Last updated {{ site.time | date: "%B %-d, %Y" }}</p>

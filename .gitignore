@@ -11,3 +11,7 @@ vendor/
 
 # OS cruft
 .DS_Store
+
+# Never commit the CV: this repo is public and the CV is by request only
+*[cC][vV]*.pdf
+*[rR]esume*.pdf
