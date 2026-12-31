@@ -11,6 +11,16 @@ layout: default
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}
+{%- comment -%} Same for the apollo/ folder. The section at the bottom is hidden while it is empty. {%- endcomment -%}
+{%- assign apollo = nil -%}
+{%- for f in site.static_files -%}
+  {%- assign ext = f.extname | downcase -%}
+  {%- if f.path contains "/apollo/" -%}
+    {%- if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".gif" or ext == ".webp" -%}
+      {%- assign apollo = f.path -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
 <h1>{{ site.title }}</h1>
 
 {% if photo %}<img class="photo" src="{{ photo | relative_url | uri_escape }}" alt="{{ site.title }}">{% endif %}
@@ -104,5 +114,18 @@ My CV is available upon request. Please contact me via <a href="mailto:{{ site.e
 for a copy.
 </p>
 
-<hr>
+{% if apollo %}<h2>Research Assistant</h2>
+<div class="assistant">
+<img src="{{ apollo | relative_url | uri_escape }}" alt="Apollo">
+<div>
+<p><b>Apollo</b><br>
+Research Assistant</p>
+<p>
+Research interests include napping, outdoor fieldwork, and ensuring a healthy
+work-life balance.
+</p>
+</div>
+</div>
+
+{% endif %}<hr>
 <p class="updated">Last updated {{ site.time | date: "%B %-d, %Y" }}</p>
