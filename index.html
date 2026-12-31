@@ -11,9 +11,9 @@ layout: default
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}
-<h1>Patryk Wojtkowski</h1>
+<h1>{{ site.title }}</h1>
 
-{% if photo %}<img class="photo" src="{{ photo | relative_url | uri_escape }}" alt="Patryk Wojtkowski">{% endif %}
+{% if photo %}<img class="photo" src="{{ photo | relative_url | uri_escape }}" alt="{{ site.title }}">{% endif %}
 
 <p>
 PhD student, Computer Science<br>
